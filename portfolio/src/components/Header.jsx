@@ -6,7 +6,7 @@ function Header() {
 
   return (
     <header className="bg-blue-600 text-white p-4">
-      <nav className="flex justify-center items-center gap-6">
+      <nav className="flex flex-wrap justify-center items-center gap-4 sm:gap-6">
         <NavLink to="/">Início</NavLink>
         <NavLink to="/sobre">Sobre</NavLink>
         <NavLink to="/projetos">Projetos</NavLink>
