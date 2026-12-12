@@ -16,13 +16,15 @@ Portfólio pessoal desenvolvido em React para me apresentar, mostrar meus projet
 
 ### Desktop
 
-![Página inicial no computador](prints/desktop-inicio.png)
+![Página inicial no computador](prints/desktop-inicio.jpg)
 
-![Página de projetos no computador](prints/desktop-projetos.png)
+![Página de projetos no computador](prints/desktop-projetos.jpg)
+
+![Página de contato no computador](prints/desktop-contato.jpg)
 
 ### Mobile
 
-<img src="prints/celular-inicio.png" alt="Página inicial no celular" width="260"> <img src="prints/celular-projetos.png" alt="Página de projetos no celular" width="260">
+<img src="prints/celular-inicio.jpg" alt="Página inicial no celular" width="260"> <img src="prints/celular-projetos.jpg" alt="Página de projetos no celular" width="260"> <img src="prints/celular-contato.jpg" alt="Página de contato no celular" width="260">
 
 ## Tecnologias utilizadas
 
