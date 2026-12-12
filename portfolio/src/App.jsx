@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router'
 import Layout from './components/Layout'
 import Home from './pages/Home'
-import About from './pages/About'
+import Contact from './pages/Contact'
 import Projects from './pages/Projects'
 
 function App() {
@@ -10,8 +10,8 @@ function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
-          <Route path="/sobre" element={<About />} />
           <Route path="/projetos" element={<Projects />} />
+          <Route path="/contato" element={<Contact />} />
         </Route>
       </Routes>
     </BrowserRouter>
