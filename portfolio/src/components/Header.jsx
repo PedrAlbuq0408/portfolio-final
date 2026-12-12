@@ -1,7 +1,6 @@
 import { useContext } from 'react'
 import { NavLink } from 'react-router'
-import { ThemeContext } from '../contexts/ThemeContext'
-
+import { ThemeContext } from '../contexts/theme'
 function Header() {
   const { tema, alternarTema } = useContext(ThemeContext)
 

@@ -1,6 +1,5 @@
-import { createContext, useEffect, useState } from 'react'
-
-export const ThemeContext = createContext()
+import { useEffect, useState } from 'react'
+import { ThemeContext } from './theme'
 
 export function ThemeProvider({ children }) {
   const [tema, setTema] = useState(() => localStorage.getItem('tema') || 'claro')
